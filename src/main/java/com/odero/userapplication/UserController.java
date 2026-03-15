@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/students")
+@RequestMapping("api/students")
 public  class  UserController{
     private final List<String> students=List.of("Felix","john","mike","dan");
 @GetMapping
